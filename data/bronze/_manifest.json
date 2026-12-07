@@ -1,7 +1,7 @@
 {
  "bcb|ipca|serie=433": {
   "rows": 142,
-  "ingested_at": "2026-11-30T22:34:14+00:00"
+  "ingested_at": "2026-12-07T22:52:07+00:00"
  },
  "pncp|contratos|cod_ibge=5200258|ano_publicacao=2023|mes=1": {
   "rows": 0,
@@ -153,11 +153,15 @@
  },
  "pncp|contratos|cod_ibge=5200258|ano_publicacao=2026|mes=10": {
   "rows": 11,
-  "ingested_at": "2026-11-30T22:39:09+00:00"
+  "ingested_at": "2026-12-07T22:59:04+00:00"
  },
  "pncp|contratos|cod_ibge=5200258|ano_publicacao=2026|mes=11": {
   "rows": 5,
-  "ingested_at": "2026-11-30T22:38:55+00:00"
+  "ingested_at": "2026-12-07T22:58:39+00:00"
+ },
+ "pncp|contratos|cod_ibge=5200258|ano_publicacao=2026|mes=12": {
+  "rows": 0,
+  "ingested_at": "2026-12-07T22:58:03+00:00"
  },
  "pncp|contratos|cod_ibge=5200258|ano_publicacao=2026|mes=2": {
   "rows": 0,
@@ -189,7 +193,7 @@
  },
  "pncp|contratos|cod_ibge=5200258|ano_publicacao=2026|mes=9": {
   "rows": 0,
-  "ingested_at": "2026-11-30T22:39:19+00:00"
+  "ingested_at": "2026-12-07T22:59:21+00:00"
  },
  "pncp|contratos|cod_ibge=5205497|ano_publicacao=2023|mes=1": {
   "rows": 0,
@@ -341,11 +345,15 @@
  },
  "pncp|contratos|cod_ibge=5205497|ano_publicacao=2026|mes=10": {
   "rows": 32,
-  "ingested_at": "2026-11-30T22:40:19+00:00"
+  "ingested_at": "2026-12-07T23:00:51+00:00"
  },
  "pncp|contratos|cod_ibge=5205497|ano_publicacao=2026|mes=11": {
   "rows": 19,
-  "ingested_at": "2026-11-30T22:39:59+00:00"
+  "ingested_at": "2026-12-07T23:00:13+00:00"
+ },
+ "pncp|contratos|cod_ibge=5205497|ano_publicacao=2026|mes=12": {
+  "rows": 0,
+  "ingested_at": "2026-12-07T22:59:36+00:00"
  },
  "pncp|contratos|cod_ibge=5205497|ano_publicacao=2026|mes=2": {
   "rows": 98,
@@ -377,7 +385,7 @@
  },
  "pncp|contratos|cod_ibge=5205497|ano_publicacao=2026|mes=9": {
   "rows": 56,
-  "ingested_at": "2026-11-30T22:40:57+00:00"
+  "ingested_at": "2026-12-07T23:02:02+00:00"
  },
  "pncp|contratos|cod_ibge=5208004|ano_publicacao=2023|mes=1": {
   "rows": 0,
@@ -529,11 +537,15 @@
  },
  "pncp|contratos|cod_ibge=5208004|ano_publicacao=2026|mes=10": {
   "rows": 5,
-  "ingested_at": "2026-11-30T22:43:19+00:00"
+  "ingested_at": "2026-12-07T23:05:07+00:00"
  },
  "pncp|contratos|cod_ibge=5208004|ano_publicacao=2026|mes=11": {
   "rows": 0,
-  "ingested_at": "2026-11-30T22:42:51+00:00"
+  "ingested_at": "2026-12-07T23:04:43+00:00"
+ },
+ "pncp|contratos|cod_ibge=5208004|ano_publicacao=2026|mes=12": {
+  "rows": 0,
+  "ingested_at": "2026-12-07T23:04:23+00:00"
  },
  "pncp|contratos|cod_ibge=5208004|ano_publicacao=2026|mes=2": {
   "rows": 12,
@@ -565,7 +577,7 @@
  },
  "pncp|contratos|cod_ibge=5208004|ano_publicacao=2026|mes=9": {
   "rows": 3,
-  "ingested_at": "2026-11-30T22:43:37+00:00"
+  "ingested_at": "2026-12-07T23:05:43+00:00"
  },
  "pncp|contratos|cod_ibge=5212501|ano_publicacao=2023|mes=1": {
   "rows": 0,
@@ -717,11 +729,15 @@
  },
  "pncp|contratos|cod_ibge=5212501|ano_publicacao=2026|mes=10": {
   "rows": 10,
-  "ingested_at": "2026-11-30T22:38:03+00:00"
+  "ingested_at": "2026-12-07T22:57:03+00:00"
  },
  "pncp|contratos|cod_ibge=5212501|ano_publicacao=2026|mes=11": {
-  "rows": 13,
-  "ingested_at": "2026-11-30T22:37:41+00:00"
+  "rows": 15,
+  "ingested_at": "2026-12-07T22:56:37+00:00"
+ },
+ "pncp|contratos|cod_ibge=5212501|ano_publicacao=2026|mes=12": {
+  "rows": 0,
+  "ingested_at": "2026-12-07T22:56:00+00:00"
  },
  "pncp|contratos|cod_ibge=5212501|ano_publicacao=2026|mes=2": {
   "rows": 5,
@@ -753,7 +769,7 @@
  },
  "pncp|contratos|cod_ibge=5212501|ano_publicacao=2026|mes=9": {
   "rows": 3,
-  "ingested_at": "2026-11-30T22:38:18+00:00"
+  "ingested_at": "2026-12-07T22:57:40+00:00"
  },
  "pncp|contratos|cod_ibge=5215231|ano_publicacao=2023|mes=1": {
   "rows": 0,
@@ -905,11 +921,15 @@
  },
  "pncp|contratos|cod_ibge=5215231|ano_publicacao=2026|mes=10": {
   "rows": 6,
-  "ingested_at": "2026-11-30T22:42:06+00:00"
+  "ingested_at": "2026-12-07T23:03:39+00:00"
  },
  "pncp|contratos|cod_ibge=5215231|ano_publicacao=2026|mes=11": {
   "rows": 2,
-  "ingested_at": "2026-11-30T22:41:46+00:00"
+  "ingested_at": "2026-12-07T23:03:04+00:00"
+ },
+ "pncp|contratos|cod_ibge=5215231|ano_publicacao=2026|mes=12": {
+  "rows": 0,
+  "ingested_at": "2026-12-07T23:02:24+00:00"
  },
  "pncp|contratos|cod_ibge=5215231|ano_publicacao=2026|mes=2": {
   "rows": 1,
@@ -941,7 +961,7 @@
  },
  "pncp|contratos|cod_ibge=5215231|ano_publicacao=2026|mes=9": {
   "rows": 5,
-  "ingested_at": "2026-11-30T22:42:27+00:00"
+  "ingested_at": "2026-12-07T23:04:06+00:00"
  },
  "pncp|contratos|cod_ibge=5217609|ano_publicacao=2023|mes=1": {
   "rows": 0,
@@ -1093,11 +1113,15 @@
  },
  "pncp|contratos|cod_ibge=5217609|ano_publicacao=2026|mes=10": {
   "rows": 1,
-  "ingested_at": "2026-11-30T22:44:26+00:00"
+  "ingested_at": "2026-12-07T23:07:10+00:00"
  },
  "pncp|contratos|cod_ibge=5217609|ano_publicacao=2026|mes=11": {
   "rows": 0,
-  "ingested_at": "2026-11-30T22:44:04+00:00"
+  "ingested_at": "2026-12-07T23:06:36+00:00"
+ },
+ "pncp|contratos|cod_ibge=5217609|ano_publicacao=2026|mes=12": {
+  "rows": 0,
+  "ingested_at": "2026-12-07T23:06:10+00:00"
  },
  "pncp|contratos|cod_ibge=5217609|ano_publicacao=2026|mes=2": {
   "rows": 1,
@@ -1129,7 +1153,7 @@
  },
  "pncp|contratos|cod_ibge=5217609|ano_publicacao=2026|mes=9": {
   "rows": 0,
-  "ingested_at": "2026-11-30T22:44:32+00:00"
+  "ingested_at": "2026-12-07T23:07:37+00:00"
  },
  "pncp|contratos|cod_ibge=5219753|ano_publicacao=2023|mes=1": {
   "rows": 0,
@@ -1281,11 +1305,15 @@
  },
  "pncp|contratos|cod_ibge=5219753|ano_publicacao=2026|mes=10": {
   "rows": 16,
-  "ingested_at": "2026-11-30T22:45:33+00:00"
+  "ingested_at": "2026-12-07T23:09:25+00:00"
  },
  "pncp|contratos|cod_ibge=5219753|ano_publicacao=2026|mes=11": {
   "rows": 3,
-  "ingested_at": "2026-11-30T22:45:11+00:00"
+  "ingested_at": "2026-12-07T23:08:50+00:00"
+ },
+ "pncp|contratos|cod_ibge=5219753|ano_publicacao=2026|mes=12": {
+  "rows": 0,
+  "ingested_at": "2026-12-07T23:08:04+00:00"
  },
  "pncp|contratos|cod_ibge=5219753|ano_publicacao=2026|mes=2": {
   "rows": 13,
@@ -1317,7 +1345,7 @@
  },
  "pncp|contratos|cod_ibge=5219753|ano_publicacao=2026|mes=9": {
   "rows": 10,
-  "ingested_at": "2026-11-30T22:45:55+00:00"
+  "ingested_at": "2026-12-07T23:09:55+00:00"
  },
  "pncp|contratos|cod_ibge=5221858|ano_publicacao=2023|mes=1": {
   "rows": 4,
@@ -1469,11 +1497,15 @@
  },
  "pncp|contratos|cod_ibge=5221858|ano_publicacao=2026|mes=10": {
   "rows": 16,
-  "ingested_at": "2026-11-30T22:36:43+00:00"
+  "ingested_at": "2026-12-07T22:55:18+00:00"
  },
  "pncp|contratos|cod_ibge=5221858|ano_publicacao=2026|mes=11": {
   "rows": 13,
-  "ingested_at": "2026-11-30T22:36:22+00:00"
+  "ingested_at": "2026-12-07T22:54:55+00:00"
+ },
+ "pncp|contratos|cod_ibge=5221858|ano_publicacao=2026|mes=12": {
+  "rows": 1,
+  "ingested_at": "2026-12-07T22:54:15+00:00"
  },
  "pncp|contratos|cod_ibge=5221858|ano_publicacao=2026|mes=2": {
   "rows": 9,
@@ -1505,7 +1537,7 @@
  },
  "pncp|contratos|cod_ibge=5221858|ano_publicacao=2026|mes=9": {
   "rows": 4,
-  "ingested_at": "2026-11-30T22:37:03+00:00"
+  "ingested_at": "2026-12-07T22:55:46+00:00"
  },
  "siconfi|dca|5200258|2016|DCA-Anexo I-E": {
   "version": "2017-05-22T22:35:18Z"
@@ -2307,7 +2339,7 @@
   "version": "2026-04-08T14:01:57Z"
  },
  "siconfi|rgf|5221858|2025|Q3": {
-  "version": "2026-04-08T14:39:53Z"
+  "version": "2026-12-04T15:42:59Z"
  },
  "siconfi|rgf|5221858|2026|Q2": {
   "version": "2026-09-29T14:51:18Z"
@@ -2642,7 +2674,7 @@
  },
  "siconfi|rgf|cod_ibge=5221858|ano=2025|periodicidade=Q|periodo=3": {
   "rows": 172,
-  "ingested_at": "2026-11-11T14:08:14+00:00"
+  "ingested_at": "2026-12-07T22:52:19+00:00"
  },
  "siconfi|rgf|cod_ibge=5221858|ano=2026|periodicidade=Q|periodo=2": {
   "rows": 167,
@@ -2773,6 +2805,12 @@
  },
  "siconfi|rreo|5205497|2026|4|RREO-Anexo 02": {
   "version": "2026-09-30T08:54:07Z"
+ },
+ "siconfi|rreo|5205497|2026|5|RREO-Anexo 01": {
+  "version": "2026-11-30T17:32:28Z"
+ },
+ "siconfi|rreo|5205497|2026|5|RREO-Anexo 02": {
+  "version": "2026-11-30T17:32:28Z"
  },
  "siconfi|rreo|5208004|2016|6|RREO-Anexo 01": {
   "version": "2017-09-26T16:01:03Z"
@@ -2971,6 +3009,12 @@
  },
  "siconfi|rreo|5215231|2026|4|RREO-Anexo 02": {
   "version": "2026-09-30T13:14:21Z"
+ },
+ "siconfi|rreo|5215231|2026|5|RREO-Anexo 01": {
+  "version": "2026-11-30T14:00:20Z"
+ },
+ "siconfi|rreo|5215231|2026|5|RREO-Anexo 02": {
+  "version": "2026-11-30T14:00:20Z"
  },
  "siconfi|rreo|5217609|2016|6|RREO-Anexo 01": {
   "version": "2017-05-03T12:26:36Z"
@@ -3260,6 +3304,10 @@
   "rows": 403,
   "ingested_at": "2026-11-11T14:11:11+00:00"
  },
+ "siconfi|rreo|anexo=RREO-Anexo 01|cod_ibge=5205497|ano=2026|periodo=5": {
+  "rows": 395,
+  "ingested_at": "2026-12-07T22:52:57+00:00"
+ },
  "siconfi|rreo|anexo=RREO-Anexo 01|cod_ibge=5208004|ano=2016|periodo=6": {
   "rows": 372,
   "ingested_at": "2026-11-11T14:12:15+00:00"
@@ -3391,6 +3439,10 @@
  "siconfi|rreo|anexo=RREO-Anexo 01|cod_ibge=5215231|ano=2026|periodo=4": {
   "rows": 349,
   "ingested_at": "2026-11-11T14:12:10+00:00"
+ },
+ "siconfi|rreo|anexo=RREO-Anexo 01|cod_ibge=5215231|ano=2026|periodo=5": {
+  "rows": 337,
+  "ingested_at": "2026-12-07T22:53:11+00:00"
  },
  "siconfi|rreo|anexo=RREO-Anexo 01|cod_ibge=5217609|ano=2016|periodo=6": {
   "rows": 358,
@@ -3612,6 +3664,10 @@
   "rows": 735,
   "ingested_at": "2026-11-11T14:11:12+00:00"
  },
+ "siconfi|rreo|anexo=RREO-Anexo 02|cod_ibge=5205497|ano=2026|periodo=5": {
+  "rows": 757,
+  "ingested_at": "2026-12-07T22:52:58+00:00"
+ },
  "siconfi|rreo|anexo=RREO-Anexo 02|cod_ibge=5208004|ano=2016|periodo=6": {
   "rows": 658,
   "ingested_at": "2026-11-11T14:12:16+00:00"
@@ -3743,6 +3799,10 @@
  "siconfi|rreo|anexo=RREO-Anexo 02|cod_ibge=5215231|ano=2026|periodo=4": {
   "rows": 736,
   "ingested_at": "2026-11-11T14:12:12+00:00"
+ },
+ "siconfi|rreo|anexo=RREO-Anexo 02|cod_ibge=5215231|ano=2026|periodo=5": {
+  "rows": 732,
+  "ingested_at": "2026-12-07T22:53:12+00:00"
  },
  "siconfi|rreo|anexo=RREO-Anexo 02|cod_ibge=5217609|ano=2016|periodo=6": {
   "rows": 610,
